@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+.claude/
+CLAUDE.local.md
+*.wav
+
+# Large files (host separately, e.g. Hugging Face)
+data/*
+!data/total_sentences_en.txt

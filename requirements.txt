@@ -1,0 +1,4 @@
+mlx>=0.24
+numpy>=1.26
+tokenizers>=0.22
+miniaudio>=1.71
